@@ -41,7 +41,7 @@
 
 ## The idea
 
-Niles Heron (your colleague at Verse and Hook) uses a private GitHub repository
+Niles Heron (your colleague at Verse + Hook) uses a private GitHub repository
 as persistent memory for his AI workflow. Instead of re-explaining context at the
 start of every session, that context lives in a structured repo that Claude
 (and other AI tools) can load on demand.
@@ -70,7 +70,7 @@ make your Claude sessions meaningfully more useful.
 ## Questions to ask
 
 ### Identity and role
-- What's your name, and what do you do at Verse and Hook (or more broadly)?
+- What's your name, and what do you do at Verse + Hook (or more broadly)?
 - What's your primary email address? Any secondary work addresses?
 - What's your GitHub username, or do you need to create an account?
 
@@ -139,7 +139,7 @@ profile_owner: "[FIRST NAME]"
 professional_context:
   name: "[FULL NAME]"
   primary_role: "[TITLE]"
-  organization: "Verse and Hook"
+  organization: "Verse + Hook"
   email: "[PRIMARY EMAIL]"
 
   active_projects:
